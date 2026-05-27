@@ -4,7 +4,7 @@
 
 print("--- BLOOD DONOR SCREENING SYSTEM ---")
 donor_age = int(input("Enter donor's age: "))
-donor_weight = float(input("Enter donor's weight (kg): "))
+donor_weight = int(input("Enter donor's weight (kg): "))
 
 # Hệ thống kiểm tra điều kiện hiến máu
 if donor_age >= 18 and donor_weight >= 50:
